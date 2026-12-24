@@ -8,7 +8,7 @@ require (
 	github.com/grokify/html-strip-tags-go v0.1.0
 	github.com/indes/telegraph-go v1.0.1
 	github.com/mmcdole/gofeed v1.5.0
-	github.com/spf13/cast v1.10.0
+	github.com/spf13/cast v1.11.0
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/atomic v1.12.0
